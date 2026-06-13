@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>影片搜索 - 日韩好看视频</title>
+    <meta name="description" content="搜索日韩在线好看视频，按片名、地区、类型、标签快速查找韩国电影、日本电视剧、日韩综艺和高清影视资源。">
+    <meta name="keywords" content="日韩视频,韩国电影,日本电视剧,免费在线观看,高清影视,日韩综艺,最新电影,热门电视剧,在线播放,影视资源,影片搜索,影视搜索,在线搜索">
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-logo" href="./index.html" aria-label="日韩好看视频">
+                <span class="logo-mark">▶</span>
+                <span class="logo-text">日韩好看视频</span>
+            </a>
+            <nav class="desktop-nav" aria-label="主导航">
+                <a class="nav-link" href="./index.html">首页</a>
+                <a class="nav-link" href="./categories.html">分类总览</a>
+                <a class="nav-link" href="./category-japan-korea.html">日韩精选</a>
+                <a class="nav-link" href="./category-cinema-now.html">电影热映</a>
+                <a class="nav-link" href="./rankings.html">排行榜</a>
+                <a class="nav-link active" href="./search.html">搜索</a>
+            </nav>
+            <form class="header-search" action="./search.html" method="get">
+                <input type="search" name="q" placeholder="搜索片名、类型、地区" autocomplete="off">
+                <button type="submit">搜索</button>
+            </form>
+            <button class="mobile-toggle" type="button" aria-label="打开导航" aria-controls="mobileMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <form class="mobile-search" action="./search.html" method="get">
+                <input type="search" name="q" placeholder="搜索片名、类型、地区" autocomplete="off">
+                <button type="submit">搜索</button>
+            </form>
+            <a class="mobile-link" href="./index.html">首页</a>
+            <a class="mobile-link" href="./categories.html">分类总览</a>
+            <a class="mobile-link" href="./category-japan-korea.html">日韩精选</a>
+            <a class="mobile-link" href="./category-cinema-now.html">电影热映</a>
+            <a class="mobile-link" href="./rankings.html">排行榜</a>
+            <a class="mobile-link active" href="./search.html">搜索</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero search-hero">
+            <div>
+                <span class="section-kicker">Search</span>
+                <h1>搜索影视资源</h1>
+                <p>输入片名、题材、地区、年份或标签，快速查找韩国电影、日本电视剧、日韩综艺与高清影视内容。</p>
+            </div>
+        </section>
+        <section class="section-wrap search-panel">
+            <form class="search-page-form" action="./search.html" method="get" data-search-form>
+                <input type="search" name="q" placeholder="搜索片名、类型、地区、标签" autocomplete="off" data-search-input>
+                <button type="submit">搜索</button>
+            </form>
+            <div class="filter-tabs" data-filter-tabs>
+                <button type="button" class="active" data-filter="all">全部</button>
+                <button type="button" data-filter="电影">电影</button>
+                <button type="button" data-filter="剧">剧集</button>
+                <button type="button" data-filter="综艺">综艺</button>
+                <button type="button" data-filter="日韩">日韩</button>
+                <button type="button" data-filter="悬疑">悬疑</button>
+            </div>
+            <div class="search-status" data-search-status>输入关键词即可开始查找影片。</div>
+            <div class="movie-grid search-results" data-search-results></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a class="footer-logo" href="./index.html">
+                    <span class="logo-mark">▶</span>
+                    <span>日韩好看视频</span>
+                </a>
+                <p>畅享最新日韩电影、电视剧，无需等待，即刻观看！提供高清画质的韩国电影、日本电视剧、日韩综艺节目，每日更新最新影视资源。</p>
+            </div>
+            <div class="footer-col">
+                <h2>热门入口</h2>
+                <ul>
+                    <li><a href="./categories.html">分类总览</a></li>
+                    <li><a href="./rankings.html">影视排行榜</a></li>
+                    <li><a href="./search.html">影片搜索</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2>精选分类</h2>
+                <ul>
+                    <li><a href="./category-japan-korea.html">日韩精选</a></li>
+                    <li><a href="./category-cinema-now.html">电影热映</a></li>
+                    <li><a href="./category-drama-series.html">追剧剧场</a></li>
+                    <li><a href="./category-romance-fantasy.html">爱情奇幻</a></li>
+                    <li><a href="./category-suspense-action.html">悬疑动作</a></li>
+                    <li><a href="./category-comedy-variety.html">喜剧综艺</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2>观影内容</h2>
+                <p>韩国电影、日本电视剧、日韩综艺、最新电影、热门电视剧与高清影视资源每日更新。</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 日韩好看视频. 免费高清影视资源每日更新</div>
+    </footer>
+    <script src="./assets/js/site.js"></script>
+    <script src="./assets/js/search-data.js"></script>
+    <script src="./assets/js/search.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
